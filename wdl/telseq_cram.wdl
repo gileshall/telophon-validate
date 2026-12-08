@@ -13,7 +13,7 @@ workflow TelseqCram {
     File ref_fasta_fai
     Int k = 10
     Int read_length = 151
-    String telseq_cram_docker = "us-central1-docker.pkg.dev/broad-dsde-methods/telophon/telseq_cram:c3e0af8-dirty"
+    String telseq_cram_docker = "us-central1-docker.pkg.dev/broad-dsde-methods/telophon/telseq_cram:d2de747"
     Int cpu = 4
     Int preemptible = 2
   }

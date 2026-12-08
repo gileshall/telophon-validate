@@ -10,7 +10,7 @@ workflow Telseq {
     File manifest
     File ref_fasta
     File ref_fasta_fai
-    String telseq_docker = "us-central1-docker.pkg.dev/broad-dsde-methods/telophon/telseq:c3e0af8-dirty"
+    String telseq_docker = "us-central1-docker.pkg.dev/broad-dsde-methods/telophon/telseq:d2de747"
     Int cpu = 8
     Int preemptible = 2
   }

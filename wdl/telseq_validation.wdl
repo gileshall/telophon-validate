@@ -7,7 +7,7 @@ version 1.0
 # estimate tracks stock TelSeq overall and per center and pipeline version.
 # Choose samples spanning every center and pipeline version.
 
-import "https://raw.githubusercontent.com/gileshall/telophon/a45a0b79f4a2326a57ab27c328da3a5139efe80a/wdl/telophon.wdl" as telophon
+import "https://raw.githubusercontent.com/gileshall/telophon/454c420f8d21b8f253dded17e6116fa545bf268a/wdl/telophon.wdl" as telophon
 import "telseq.wdl" as telseq
 
 workflow TelseqValidation {
@@ -26,9 +26,9 @@ workflow TelseqValidation {
     String read_length = "auto"
     String? user_project
 
-    String docker = "us-central1-docker.pkg.dev/broad-dsde-methods/telophon/telophon:0.1.0-a45a0b7-dirty"
-    String telseq_docker = "us-central1-docker.pkg.dev/broad-dsde-methods/telophon/telseq:c3e0af8-dirty"
-    String compare_docker = "us-central1-docker.pkg.dev/broad-dsde-methods/telophon/compare:c3e0af8-dirty"
+    String docker = "us-central1-docker.pkg.dev/broad-dsde-methods/telophon/telophon:0.1.0-968b758"
+    String telseq_docker = "us-central1-docker.pkg.dev/broad-dsde-methods/telophon/telseq:d2de747"
+    String compare_docker = "us-central1-docker.pkg.dev/broad-dsde-methods/telophon/compare:d2de747"
     Int shard_size = 25
     Int telseq_cpu = 8
     Int preemptible = 2
